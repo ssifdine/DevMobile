@@ -25,5 +25,5 @@ Features:
 - Built using ViewModel, Coroutines, and Material 3
 
 ---
-🧠 Author: Saad EL MABROUK
+🧠 Author: Saif Dine Hassidou
 📅 Year: 2024-2025
